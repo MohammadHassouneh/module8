@@ -5,8 +5,8 @@ def downcase_it (string):
     return string.lower()
 
 if len(sys.argv) > 1 :
-   for param in sys.argv:
-      print(downcase_it(param))
+   for i in range(1,len(sys.argv)):
+      print(downcase_it(sys.argv[i]))
 
 else:
     print("none")
